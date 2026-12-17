@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#4f46e5",
+    "primaryContrast": "#ffffff",
+    "background": "#ffffff",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#eceef6",
+    "text": "#0B0B0E",
+    "muted": "#7B756A",
+    "border": "rgba(11,11,14,.12)"
+  },
+  "fonts": {
+    "heading": "'Bodoni Moda', Didot, Georgia, serif",
+    "body": "'Manrope', ui-sans-serif, system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

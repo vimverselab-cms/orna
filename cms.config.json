@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "ORNA",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

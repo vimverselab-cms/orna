@@ -1,0 +1,471 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "ORNA",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Collections",
+    "href": "#collections",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Lookbook",
+    "href": "#lookbook",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Atelier",
+    "href": "#story",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "0",
+  "link7": {
+    "text": "Collections",
+    "href": "#collections",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Lookbook",
+    "href": "#lookbook",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Atelier",
+    "href": "#story",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Order on WhatsApp",
+    "href": "https://wa.me/8801700000000",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text2": "Dhaka · Autumn Edit 2026",
+  "text3": "Cloth that",
+  "text4": "holds",
+  "text5": "a",
+  "text6": "silhouette",
+  "text7": "ORNA makes quiet, sculptural clothing in small batches — cut from natural fibres, finished by hand, and built to move with you rather than around you.",
+  "link12": {
+    "text": "Explore the edit",
+    "href": "#collections",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Book a fitting",
+    "href": "https://wa.me/8801700000000",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text8": "40+",
+  "text9": "Artisans",
+  "text10": "12/yr",
+  "text11": "Drops",
+  "text12": "4.9",
+  "text13": "Avg. rating",
+  "text14": "01 — Drape",
+  "image1": {
+    "src": "https://images.pexels.com/photos/19919589/pexels-photo-19919589/free-photo-of-model-in-velvet-dress-and-hat.jpeg?auto=compress&cs=tinysrgb&w=640",
+    "alt": "Model in a velvet column dress and wide-brim hat",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "eager"
+  },
+  "text15": "Column Dress",
+  "text16": "Hand-dyed silk · ৳8,400",
+  "text17": "02 — Noir",
+  "image2": {
+    "src": "https://images.pexels.com/photos/14495181/pexels-photo-14495181.jpeg?auto=compress&cs=tinysrgb&w=640",
+    "alt": "Model in a sculpted black blazer",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "eager"
+  },
+  "text18": "Sculpted Blazer",
+  "text19": "Wool crepe · ৳12,900",
+  "text20": "03 — Daily",
+  "image3": {
+    "src": "https://images.pexels.com/photos/10768244/pexels-photo-10768244.jpeg?auto=compress&cs=tinysrgb&w=640",
+    "alt": "Model in a black long-sleeve column dress",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "eager"
+  },
+  "text21": "Ribbed Column Tee",
+  "text22": "Organic cotton · ৳2,400",
+  "text23": "04 — Tailored",
+  "image4": {
+    "src": "https://images.pexels.com/photos/18434598/pexels-photo-18434598/free-photo-of-woman-posing-in-a-white-shirt-and-brown-leather-pants.jpeg?auto=compress&cs=tinysrgb&w=640",
+    "alt": "Model in a white shirt and wide-leg trousers",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "eager"
+  },
+  "text24": "Wide-leg Trouser",
+  "text25": "Heavy linen · ৳5,600",
+  "text26": "05 — Bloom",
+  "image5": {
+    "src": "https://images.pexels.com/photos/33000738/pexels-photo-33000738/free-photo-of-stylish-woman-in-sunglasses-outside-modern-building.jpeg?auto=compress&cs=tinysrgb&w=640",
+    "alt": "Model in a pleated white shirt in the city",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "eager"
+  },
+  "text27": "Pleated Shirt",
+  "text28": "Cupro twill · ৳6,200",
+  "text29": "06 — Accent",
+  "image6": {
+    "src": "https://images.pexels.com/photos/10204439/pexels-photo-10204439.jpeg?auto=compress&cs=tinysrgb&w=640",
+    "alt": "Model wearing a long silk scarf",
+    "title": null,
+    "width": 640,
+    "height": 800,
+    "loading": "eager"
+  },
+  "text30": "Long Scarf",
+  "text31": "Mulberry silk · ৳3,100",
+  "text32": "Drag to spin",
+  "text33": "Scroll to discover",
+  "text34": "SS/26 — 40 pieces per drop",
+  "text35": "Hand-finished in Dhaka",
+  "text36": "Natural fibres only",
+  "text37": "Small batches · 40 pieces",
+  "text38": "7-day exchange",
+  "text39": "Cash on delivery",
+  "text40": "Hand-finished in Dhaka",
+  "text41": "Natural fibres only",
+  "text42": "Small batches · 40 pieces",
+  "text43": "7-day exchange",
+  "text44": "Cash on delivery",
+  "text45": "The Autumn Edit",
+  "text46": "Three ways to",
+  "text47": "wear",
+  "text48": "a silhouette.",
+  "link14": {
+    "text": "View all pieces",
+    "href": "#lookbook",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "01",
+  "image7": {
+    "src": "https://images.pexels.com/photos/13327309/pexels-photo-13327309.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "alt": "Draped brown silk top in warm studio light",
+    "title": null,
+    "width": 800,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text50": "The Drape Line",
+  "text51": "Bias-cut silk · from ৳8,400",
+  "text52": "Add",
+  "text53": "02",
+  "image8": {
+    "src": "https://images.pexels.com/photos/11900126/pexels-photo-11900126.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "alt": "Sculpted dark coat against a muted backdrop",
+    "title": null,
+    "width": 800,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text54": "Noir Study",
+  "text55": "Sculpted wool · from ৳12,900",
+  "text56": "Add",
+  "text57": "03",
+  "image9": {
+    "src": "https://images.pexels.com/photos/15758623/pexels-photo-15758623/free-photo-of-women-wearing-corsets.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "alt": "Two models in crisp white shirts and belts",
+    "title": null,
+    "width": 800,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text58": "Bloom Capsule",
+  "text59": "Pleated cupro · from ৳6,200",
+  "text60": "Add",
+  "text61": "Lookbook 26",
+  "text62": "Five looks,",
+  "text63": "one",
+  "text64": "long afternoon.",
+  "text65": "Look 01",
+  "image10": {
+    "src": "https://images.pexels.com/photos/29945084/pexels-photo-29945084/free-photo-of-fashionable-woman-in-white-outfit-on-city-street.jpeg?auto=compress&cs=tinysrgb&w=700",
+    "alt": "Model in a white tailored suit on a city street",
+    "title": null,
+    "width": 700,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text66": "Bone on Ink",
+  "text67": "01",
+  "text68": "Long scarf, wide trouser, quiet light.",
+  "text69": "Look 02",
+  "image11": {
+    "src": "https://images.pexels.com/photos/27960323/pexels-photo-27960323/free-photo-of-portrait-of-woman-in-scarf.jpeg?auto=compress&cs=tinysrgb&w=700",
+    "alt": "Portrait with a red scarf against a dark background",
+    "title": null,
+    "width": 700,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text70": "Ember Column",
+  "text71": "02",
+  "text72": "The dress that started the atelier.",
+  "text73": "Look 03",
+  "image12": {
+    "src": "https://images.pexels.com/photos/33821595/pexels-photo-33821595.jpeg?auto=compress&cs=tinysrgb&w=700",
+    "alt": "Model in a camel coat in Berlin",
+    "title": null,
+    "width": 700,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text74": "Sand Tailoring",
+  "text75": "03",
+  "text76": "One blazer, three silhouettes.",
+  "text77": "Look 04",
+  "image13": {
+    "src": "https://images.pexels.com/photos/27869363/pexels-photo-27869363/free-photo-of-man-in-shirt-and-with-bag.jpeg?auto=compress&cs=tinysrgb&w=700",
+    "alt": "Model in a grey shirt with a leather bag",
+    "title": null,
+    "width": 700,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text78": "Slate Hours",
+  "text79": "04",
+  "text80": "Linen that keeps its line all day.",
+  "text81": "Look 05",
+  "image14": {
+    "src": "https://images.pexels.com/photos/19445633/pexels-photo-19445633/free-photo-of-young-woman-putting-on-sunglasses.jpeg?auto=compress&cs=tinysrgb&w=700",
+    "alt": "Model in warm evening light putting on sunglasses",
+    "title": null,
+    "width": 700,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text82": "Plum Light",
+  "text83": "05",
+  "text84": "Silk against the last of the sun.",
+  "image15": {
+    "src": "https://images.pexels.com/photos/29222239/pexels-photo-29222239/free-photo-of-hands-operating-vintage-sewing-machine.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "alt": "Hands operating a vintage sewing machine",
+    "title": null,
+    "width": 800,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "image16": {
+    "src": "https://images.pexels.com/photos/34100445/pexels-photo-34100445/free-photo-of-abstract-textile-art-with-layered-fabric-texture.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "alt": "Layered woven textile texture in red and pink",
+    "title": null,
+    "width": 800,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text85": "Hand",
+  "text86": "finished",
+  "text87": "Atelier notes",
+  "text88": "Cut by hand.",
+  "text89": "Worn for",
+  "text90": "years",
+  "text91": "Six tailors, one cutting table, forty pieces per drop. We work slowly on purpose — sampling in cotton before we ever touch silk, and finishing every hem by hand so the weight of the cloth sits where it should.",
+  "text92": "Nothing here is designed for a season. It is designed for the ten years after it.",
+  "text93": "100%",
+  "text94": "Natural fibres",
+  "text95": "40",
+  "text96": "Pieces per drop",
+  "text97": "7 days",
+  "text98": "Easy exchange",
+  "text99": "6 tailors",
+  "text100": "In the atelier",
+  "text101": "Made in Dhaka",
+  "text102": "Cut, stitched and finished in our own atelier.",
+  "text103": "Natural fibres",
+  "text104": "Silk, linen, cotton and cupro. Nothing synthetic.",
+  "text105": "Small batches",
+  "text106": "Forty pieces a drop, then we close the table.",
+  "text107": "Cash on delivery",
+  "text108": "Nationwide, plus a 7-day exchange window.",
+  "text109": "The list",
+  "text110": "First look,",
+  "text111": "before the",
+  "text112": "drop",
+  "text113": "One letter per drop. Studio notes, cloth stories, and a link that opens thirty minutes before the rest of the city.",
+  "text114": "Email address",
+  "text115": "Join",
+  "text116": "No spam, ever. Unsubscribe in one click.",
+  "link15": {
+    "text": "Order on WhatsApp",
+    "href": "https://wa.me/8801700000000?text=Hi%20ORNA%2C%20I%27d%20like%20to%20order.",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link16": {
+    "text": "Email the studio",
+    "href": "mailto:studio@orna.example",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "ORNA",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text117": "A small atelier in Dhaka making clothing that holds its shape — and yours.",
+  "text118": "Shop",
+  "link18": {
+    "text": "The Autumn Edit",
+    "href": "#collections",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Lookbook 26",
+    "href": "#lookbook",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Drape Line",
+    "href": "#collections",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Blazers",
+    "href": "#collections",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text119": "Atelier",
+  "link22": {
+    "text": "Our story",
+    "href": "#story",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Cloth & care",
+    "href": "#story",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Sizing",
+    "href": "#story",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Book a fitting",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text120": "Visit",
+  "text121": "House 14, Road 7",
+  "text122": "Dhanmondi, Dhaka 1205",
+  "text123": "Sat–Thu · 11am – 8pm",
+  "link26": {
+    "text": "+880 1700 000 000",
+    "href": "tel:+8801700000000",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text124": "© 2026 ORNA Atelier. All rights reserved.",
+  "link27": {
+    "text": "Privacy",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Terms",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Back to top ↑",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text125": "ORNA",
+  "text126": "Your bag",
+  "text127": "Your bag is empty",
+  "text128": "The new edit is quiet, but good. Start with the Drape Line.",
+  "text129": "Subtotal",
+  "text130": "৳0",
+  "link30": {
+    "text": "Order on WhatsApp",
+    "href": "https://wa.me/8801700000000",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text131": "Cash on delivery available nationwide."
+}
